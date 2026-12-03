@@ -4,9 +4,9 @@ __pycache__/
 *.pyd
 
 # Virtual environments
-.venv/
+
 venv/
-venv_mlops/
+
 env/
 
 # Tool caches
@@ -15,3 +15,11 @@ env/
 .ruff_cache/
 
 
+venv_mlops/
+.venv/
+__pycache__/
+*.pyc
+.env
+logs/
+models/
+data/
