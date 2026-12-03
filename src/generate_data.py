@@ -5,6 +5,7 @@ from typing import Final
 import numpy as np
 import pandas as pd
 
+# kind of edits
 
 """
 Module de génération d'un dataset synthétique de churn client.
