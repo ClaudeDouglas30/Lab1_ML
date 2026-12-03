@@ -5,7 +5,7 @@ from __future__ import annotations
 API FastAPI de prédiction de churn pour le lab MLOps.
 
 
-Ce service :
+Ce service:
 - charge dynamiquement le modèle courant indiqué dans `registry/current_model.txt` ;
 - expose un endpoint `/health` pour vérifier l'état de l'API et du modèle ;
 - expose un endpoint `/predict` pour faire une prédiction de churn à partir
@@ -78,7 +78,7 @@ class PredictRequest(BaseModel):
     """
 
 
-    tenure_months: int = Field(..., ge=0, le=200)
+    tenure_months: int = Field(..., ge=0, le=300)
     num_complaints: int = Field(..., ge=0, le=50)
     avg_session_minutes: float = Field(..., ge=0.0, le=500.0)
     plan_type: str
