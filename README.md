@@ -101,3 +101,6 @@ présents et seront remplacés lors d'une nouvelle exécution du pipeline.
 À noter : l'entraînement et l'évaluation utilisent le seuil appris sur la
 validation (actuellement `0.31` dans les métadonnées), tandis que l'endpoint
 `/predict` applique actuellement un seuil fixe de `0.5`.
+
+le lab 4 nous a permit d'implementer le process de CI/CD sur le depot distant  en utilisant le github actions qui sera declencher en fonction des configuration mise dans notre fichier 
+```.github/workflows/mlops-ci-cd.yml```
