@@ -104,3 +104,4 @@ validation (actuellement `0.31` dans les métadonnées), tandis que l'endpoint
 
 le lab 4 nous a permit d'implementer le process de CI/CD sur le depot distant  en utilisant le github actions qui sera declencher en fonction des configuration mise dans notre fichier 
 ```.github/workflows/mlops-ci-cd.yml```
+f
